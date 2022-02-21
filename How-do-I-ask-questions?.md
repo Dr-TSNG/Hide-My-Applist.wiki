@@ -1,3 +1,6 @@
+**Please read how to give feedback before posting it, and close all feedback if it is not on demand.**<br>
+**在發布反饋前請先詳細閱讀如何反饋，如果未按需求反饋一律關閉。**
+
 ## How do I ask questions?
 
 If you have any questions, please provide the required information.<br>

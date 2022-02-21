@@ -1,7 +1,3 @@
-# How do I ask questions?/如何提問?
-
-
-
 ## How do I ask questions?
 
 If you have any questions, please provide the required information.<br>

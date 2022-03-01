@@ -13,6 +13,7 @@ If you do not provide necessary information, we will ignore and delete your ques
 > List of Magisk modules: <br>
 > LSPosed version: <br>
 > List of LSPosed modules:<br>
+> HMA version:
 
 In some cases, we may need the log, please attach Magisk log and LSPosed log<br>
 If your device cannot boot normally, please attach the boot log<br>
@@ -33,6 +34,7 @@ Maybe you can try using the free service [Pastebin](https://pastebin.com/) to pa
 > Magisk 模塊列表：<br>
 > LSPosed 版本：<br>
 > LSPosed 模塊列表：<br>
+> HMA 版本：
 
 某些情況下，我們可能需要日誌，請附上 Magisk 日誌與 LSPosed 日誌<br>
 如果你的設備無法正常啟動，請附上開機日誌<br>

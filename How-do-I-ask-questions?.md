@@ -18,7 +18,8 @@ In some cases, we may need the log, please attach Magisk log and LSPosed log<br>
 If your device cannot boot normally, please attach the boot log<br>
 How to get the boot log: <br>
 with PC:https://t.me/hzrtools/12<br>
-with magisk20.4+ to catch log:https://t.me/hzrtools/10
+with magisk20.4+ to catch log:https://t.me/hzrtools/10<br>
+Please compress and upload the journal, or paste it to the online service, do not paste the journal directly in issues
 
 ## 如何提問?
 
@@ -36,4 +37,5 @@ with magisk20.4+ to catch log:https://t.me/hzrtools/10
 如果你的設備無法正常啟動，請附上開機日誌<br>
 開機日誌取得方式：<br>
 使用电脑:https://t.me/hzrtools/12<br>
-使用 magisk20.4+:https://t.me/hzrtools/10
+使用 magisk20.4+:https://t.me/hzrtools/10<br>
+日誌請壓縮上傳，或是黏貼到線上服務，請勿直接在 issues 中直接黏貼日誌

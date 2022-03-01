@@ -20,6 +20,7 @@ How to get the boot log: <br>
 with PC:https://t.me/hzrtools/12<br>
 with magisk20.4+ to catch log:https://t.me/hzrtools/10<br>
 Please compress and upload the journal, or paste it to the online service, do not paste the journal directly in issues
+Maybe you can try using the free service [Pastebin](https://pastebin.com/) to paste logs
 
 ## 如何提問?
 
@@ -38,4 +39,5 @@ Please compress and upload the journal, or paste it to the online service, do no
 開機日誌取得方式：<br>
 使用电脑:https://t.me/hzrtools/12<br>
 使用 magisk20.4+:https://t.me/hzrtools/10<br>
-日誌請壓縮上傳，或是黏貼到線上服務，請勿直接在 issues 中直接黏貼日誌
+日誌請壓縮上傳，或是黏貼到線上服務，請勿直接在 issues 中直接黏貼日誌，<br>
+或許可以嘗試使用免費服務 [Pastebin](https://pastebin.com/) 來黏貼日誌。
